@@ -24,7 +24,7 @@ Application gestion de cours de natation:
 ## How It Works
 - Accès Maître nageur en tant qu'administrateur de l'application
 - Accès parent en tant qu'utilisateur, vues restreintes
-- Stockage des données dans une 'bdd' cryptée
+- Stockage des données dans une `bdd` cryptée
 - Aucune donnée bancaire
 - Aucune diffusion ou mise à disposition des données utilisateurs enregistrées dans la `bdd` à des tiers
 
