@@ -27,7 +27,7 @@ Application gestion de cours de natation:
 - Accès parent en tant qu'utilisateur, vues restreintes
 - Stockage des données dans une 'bdd' cryptée
 - Aucune donnée bancaire
-- Aucune diffusion ou mise à disposition des données utilisateurs enregistrées dans la 'bdd' à des tiers
+- Aucune diffusion ou mise à disposition des données utilisateurs enregistrées dans la `bdd` à des tiers
 
 ## Contributors
 <a href="https://github.com/Me-creator-cpu/plouf/graphs/contributors">
