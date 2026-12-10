@@ -4,7 +4,7 @@
 [sql-badge]: https://www.svgrepo.com/show/438985/sql.svg
 [tel-badge]: https://www.svgrepo.com/show/438991/string-search.svg
 
-# PloufPlouf
+# <img src="https://www.svgrepo.com/show/297381/swimming-swim.svg" height="32" /> PloufPlouf
 <img src="https://www.svgrepo.com/show/303532/python-3-logo.svg" height="32" /> <img src="https://www.svgrepo.com/show/331760/sql-database-generic.svg" height="32" />
 
 Application gestion de cours de natation:
