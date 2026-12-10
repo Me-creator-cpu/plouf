@@ -18,10 +18,18 @@ Application gestion de cours de natation:
   - gestion enfant(s)
   - réservation/annulation de cours
   - gestion des données de contact (tél, mail)
- 
+
+> [!NOTE]
+> Version en cours de prototypage
+
 ## How It Works
 - Accès Maître nageur en tant qu'administrateur de l'application
 - Accès parent en tant qu'utilisateur, vues restreintes
 - Stockage des données dans une 'bdd' cryptée
 - Aucune donnée bancaire
 - Aucune diffusion ou mise à disposition des données utilisateurs enregistrées dans la 'bdd' à des tiers
+
+## Contributors
+<a href="https://github.com/Me-creator-cpu/plouf/graphs/contributors">
+  <img src="https://contrib.rocks/image?repo=Me-creator-cpu/plouf" />
+</a>
