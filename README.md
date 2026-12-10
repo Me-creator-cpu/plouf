@@ -5,8 +5,8 @@
 [tel-badge]: https://www.svgrepo.com/show/438991/string-search.svg
 
 # PloufPlouf
-[![Python][py-badge]]
-[![SQL][sql-badge]]
+<img src="https://www.svgrepo.com/show/303532/python-3-logo.svg" height="16" />
+<img src="https://www.svgrepo.com/show/438985/sql.svg" height="16" />
 
 Application gestion de cours de natation:
 - Maître nageur
